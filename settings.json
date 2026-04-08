@@ -1,0 +1,131 @@
+{
+    // =========================
+    // 🧠 EDITOR: FORMATTING & BEHAVIOR
+    // =========================
+    "editor.formatOnSave": true, // Automatically format code when saving files
+    "editor.formatOnPaste": true, // Format code when pasting
+    "editor.autoIndentOnPaste": true, // Auto-indent pasted content
+    "editor.codeActions.triggerOnFocusChange": true, // Trigger fixes (like imports) when focus changes
+    "editor.foldingImportsByDefault": true, // Collapse import statements by default
+    // =========================
+    // 🔤 EDITOR: FONT & TEXT APPEARANCE
+    // =========================
+    "editor.fontSize": 22, // Font size in editor
+    "editor.fontFamily": "Fira Code", // Font family
+    "editor.fontLigatures": false, // Disable ligatures (optional alternative below)
+    // "editor.fontLigatures": "'calt', 'ss01'", // Enable specific ligatures
+    "editor.fontWeight": "300", // Light font weight
+    "editor.lineHeight": 28, // Line spacing
+    "editor.letterSpacing": 0.5, // Space between letters
+    "editor.wordWrap": "on", // Wrap long lines
+    // =========================
+    // ✨ EDITOR: CURSOR & SCROLLING
+    // =========================
+    "editor.smoothScrolling": true, // Smooth scroll effect
+    "editor.cursorBlinking": "smooth", // Smooth blinking cursor
+    "editor.cursorSmoothCaretAnimation": "on", // Smooth cursor movement
+    "editor.cursorWidth": 2, // Cursor thickness
+    // =========================
+    // 🎨 EDITOR: VISUAL AIDS
+    // =========================
+    "editor.renderWhitespace": "all", // Show spaces, tabs, etc.
+    "editor.guides.bracketPairs": true, // Show bracket guides
+    "editor.bracketPairColorization.enabled": true, // Color matching brackets
+    "editor.renderLineHighlight": "line", // Highlight active line
+    // =========================
+    // 📐 EDITOR: LAYOUT & SPACING
+    // =========================
+    "editor.padding.top": 12, // Top padding inside editor
+    "editor.padding.bottom": 12, // Bottom padding
+    // =========================
+    // 🗺️ EDITOR: MINIMAP & SCROLLBARS
+    // =========================
+    "editor.minimap.enabled": false, // Disable minimap
+    "editor.scrollbar.vertical": "hidden", // Hide vertical scrollbar
+    "editor.scrollbar.horizontal": "hidden", // Hide horizontal scrollbar
+    "editor.mouseWheelZoom": true, // Zoom with mouse wheel + Ctrl
+    // =========================
+    // 💾 FILES
+    // =========================
+    "files.autoSave": "afterDelay", // Auto-save files after delay
+    // =========================
+    // 🎨 WORKBENCH: UI & THEMES
+    // =========================
+    "workbench.colorTheme": "Min Dark", // Main color theme
+    "workbench.iconTheme": "material-icon-theme", // File icons
+    "workbench.statusBar.visible": false, // Hide status bar
+    // =========================
+    // 🪟 WINDOW SETTINGS
+    // =========================
+    "window.commandCenter": false, // Disable command center
+    "window.zoomLevel": 1, // UI zoom level
+    // =========================
+    // 💻 TERMINAL SETTINGS
+    // =========================
+    "terminal.integrated.fontFamily": "Fira Code", // Terminal font
+    "terminal.integrated.fontWeight": "400", // Terminal font weight
+    // Terminal profiles (Windows)
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": "C:\\WINDOWS\\System32\\cmd.exe",
+            "args": []
+        },
+        "Git Bash": {
+            "source": "Git Bash",
+            "icon": "terminal-git-bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Command Prompt", // Default terminal
+    // =========================
+    // 🎯 EDITOR: SYNTAX CUSTOMIZATION
+    // =========================
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "comment",
+                    "keyword",
+                    "storage",
+                    "entity.name.function",
+                    "variable.parameter",
+                    "markup.italic"
+                ],
+                "settings": {
+                    "fontStyle": "" // Remove italics/bold from these tokens
+                }
+            }
+        ]
+    },
+    // =========================
+    // 🌈 CUSTOM COLOR THEME OVERRIDES
+    // =========================
+    "workbench.colorCustomizations": {
+        "editorCursor.foreground": "#FF79C6", // Cursor color
+        // Background colors (Dracula-like theme)
+        "editor.background": "#282a36",
+        "sideBar.background": "#282a36",
+        "activityBar.background": "#282a36",
+        "titleBar.activeBackground": "#282a36",
+        "statusBar.background": "#282a36",
+        "panel.background": "#282a36",
+        // Tabs and top bar styling
+        "tabBar.background": "#282a36",
+        "tab.activeBackground": "#282a36",
+        "tab.inactiveBackground": "#282a36",
+        "tab.border": "#282a36",
+        "editorGroupHeader.tabsBackground": "#282a36",
+        // Tab text styling
+        "tab.activeBorderTop": "#bd93f9",
+        "tab.inactiveForeground": "#6272a4",
+        "tab.activeForeground": "#f8f8f2",
+        // Menu bar styling
+        "menubar.background": "#282a36",
+        "menubar.foreground": "#f8f8f2",
+        "menubar.selectionBackground": "#44475a",
+        "menubar.selectionForeground": "#f8f8f2"
+    }
+}
